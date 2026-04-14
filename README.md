@@ -1,4 +1,4 @@
-# Memory Center (Enterprise Edition)
+# Memory Center
 
 Production-grade SaaS Memory OS built with FastAPI + MySQL + PostgreSQL/pgvector + Celery.
 
